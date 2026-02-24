@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365795140598",
+    "project_id": "rosess",
+    "storage_bucket": "rosess.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365795140598:android:3edc51a83c9832f52addd7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_vDn8IVd9PkTp2VhXUA5NQ82hsjBQ648"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
